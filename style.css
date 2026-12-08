@@ -33,7 +33,7 @@ em{font-style:italic}
 .btn{display:inline-block;width:100%;border:0;cursor:pointer;font:inherit;font-weight:500;font-size:16px;letter-spacing:.5px;color:var(--espresso);background:var(--goldfolie);padding:16px 20px;border-radius:2px;text-decoration:none;text-align:center;transition:filter .2s}
 .btn:hover{filter:brightness(1.07)}
 .btn svg{display:none}
-.klein{font-size:13px;line-height:1.6;color:#5A4836;margin:14px 0 0}
+.klein,.hero .form-karte .klein{font-size:13px;line-height:1.6;color:#5A4836;margin:14px 0 0}
 .input--hidden{display:none!important}
 .sib-form-message-panel{display:none;padding:14px 16px;margin-bottom:16px;border-radius:2px;font-size:15px;line-height:1.6}
 .sib-form-message-panel--active{display:block}
